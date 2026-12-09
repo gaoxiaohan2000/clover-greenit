@@ -1,0 +1,33 @@
+factors: memory 256 GB x 0.3725 W/GB, PUE 1.36, grid 123 g/kWh, node 1.2e6 g over 157788000 s
+n128: srun -n 128 --cpu-bind=verbose,cores /home/users/jegao/greenit/clover-bm16/src/clover_leaf
+n64s: srun -n 64 -c 2 --cpu-bind=verbose,cores /home/users/jegao/greenit/clover-bm16/src/clover_leaf
+f20: srun -n 128 --cpu-bind=verbose,cores --cpu-freq=1500000-2000000:Performance /home/users/jegao/greenit/clover-bm16/src/clover_leaf
+f15: srun -n 128 --cpu-bind=verbose,cores --cpu-freq=1400000-1500000:Performance /home/users/jegao/greenit/clover-bm16/src/clover_leaf
+
+run     wall_s  RAPL_J  MHz   gCO2e  check
+n128-1  264     127644  3179  9.11   PASSED
+n128-2  266     128823  3175  9.19   PASSED
+n128-3  267     128794  3213  9.20   PASSED
+n128-4  266     128703  3192  9.18   PASSED
+n128-5  266     128908  3178  9.19   PASSED
+n64s-1  258     103092  2961  7.90   PASSED
+n64s-2  259     103304  3225  7.92   PASSED
+n64s-3  256     102561  3252  7.85   PASSED
+n64s-4  257     102581  3244  7.86   PASSED
+n64s-5  257     102325  2897  7.85   PASSED
+f20-1   272     80122   2024  7.00   PASSED
+f20-2   271     79981   1983  6.98   PASSED
+f20-3   272     80066   1983  6.99   PASSED
+f20-4   272     80207   2013  7.00   PASSED
+f20-5   271     79933   2011  6.98   PASSED
+f15-1   278     76109   1538  6.88   PASSED
+f15-2   279     76614   1547  6.92   PASSED
+f15-3   280     76705   1564  6.93   PASSED
+f15-4   280     76766   1554  6.94   PASSED
+f15-5   279     76680   1523  6.92   PASSED
+
+setting  runs  passed  wall_s  wall_spread_%  RAPL_J  MHz   gCO2e  g_spread_%  vs_n128_%
+n128     5     5       266     1.1            128794  3179  9.19   1.0         +0.0
+n64s     5     5       257     1.2            102581  3225  7.86   0.9         -14.5
+f20      5     5       272     0.4            80066   2011  6.99   0.3         -23.9
+f15      5     5       279     0.7            76680   1547  6.92   0.9         -24.7

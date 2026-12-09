@@ -1,0 +1,4 @@
+n128: srun -n 128 --cpu-bind=verbose,cores /home/users/jegao/greenit/clover-bm16/src/clover_leaf
+n64s: srun -n 64 -c 2 --cpu-bind=verbose,cores /home/users/jegao/greenit/clover-bm16/src/clover_leaf
+f20: srun -n 128 --cpu-bind=verbose,cores --cpu-freq=1500000-2000000:Performance /home/users/jegao/greenit/clover-bm16/src/clover_leaf
+f15: srun -n 128 --cpu-bind=verbose,cores --cpu-freq=1400000-1500000:Performance /home/users/jegao/greenit/clover-bm16/src/clover_leaf

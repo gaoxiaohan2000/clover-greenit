@@ -1,0 +1,25 @@
+ Step    2952 time   4.3458030 control    sound    timestep   1.49E-03       1,       1 x  1.30E-03 y  1.30E-03
+ Wall clock    259.63286805152893     
+ Average time per cell    5.9645937478021310E-009
+ Step time per cell       5.7689774419284531E-009
+ Step    2953 time   4.3472927 control    sound    timestep   1.49E-03       1,       1 x  1.30E-03 y  1.30E-03
+ Wall clock    259.71980905532837     
+ Average time per cell    5.9645705410362842E-009
+ Step time per cell       5.8014605504771076E-009
+ Step    2954 time   4.3487831 control    sound    timestep   1.49E-03       1,       1 x  1.30E-03 y  1.30E-03
+ Wall clock    259.80499315261841     
+ Average time per cell    5.9645070155721978E-009
+ Step time per cell       5.6798065391679605E-009
+ Step    2955 time   4.3502757 control    sound    timestep   1.49E-03       1,       1 x  1.30E-03 y  1.30E-03
+
+ Time    4.3517690277767835     
+                       Volume            Mass         Density        Pressure Internal Energy  Kinetic Energy    Total Energy
+ step:   2955      0.1000E+03      0.2800E+02      0.2800E+00      0.1522E+00      0.3805E+02      0.4854E+01      0.4290E+02
+
+Test problem   5 is within   0.5323244E-09% of the expected solution
+ This test is considered PASSED
+
+ Calculation complete
+ Clover is finishing
+ Wall clock    259.90462613105774     
+ First step overhead  -1.8298625946044922E-003
