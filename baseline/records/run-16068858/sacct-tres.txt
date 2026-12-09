@@ -1,0 +1,5 @@
+JobID|TRESUsageInTot|TRESUsageOutTot
+16068858||
+16068858.batch|cpu=00:00:04,fs/disk=14962619,mem=21956K,pages=0,vmem=6452K|energy=0,fs/disk=1012146
+16068858.extern||energy=0
+16068858.0|cpu=08:51:50,fs/disk=1201021980,mem=11009436K,pages=2,vmem=10873168K|energy=0,fs/disk=554709953

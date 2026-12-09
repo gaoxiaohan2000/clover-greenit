@@ -1,0 +1,4 @@
+ranks  wall_s  RAPL_J  gCO2e  check
+128    262     126436  9.0    PASSED
+96     270     131874  9.4    PASSED
+64     316     117389  9.3    PASSED

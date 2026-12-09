@@ -1,0 +1,6 @@
+JobID     Node       Wall_s  Cores  ReqMem_MiB  MaxRSS_MiB  AllRSS_MiB  Read_MB  Write_MB  sacct_J  RAPL_J  Check   State      Exit
+16068857  aion-0193  258     128    224000      85.7        10774       1201.1   554.7     empty    117658  PASSED  COMPLETED  0:0
+16068858  aion-0193  259     128    224000      87.5        10752       1201.0   554.7     empty    117933  PASSED  COMPLETED  0:0
+16068859  aion-0193  258     128    224000      85.7        10746       1200.5   554.7     empty    117926  PASSED  COMPLETED  0:0
+walltime     mean 258.3 s, range 258–259, spread (max-min)/mean 0.4 %
+RAPL energy  mean 117839.0 J, range 117658–117933, spread (max-min)/mean 0.2 %

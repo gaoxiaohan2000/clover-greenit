@@ -1,0 +1,5 @@
+JobID|JobName|Partition|NodeList|NNodes|NCPUS|AllocTRES|ReqMem|MaxRSS|AveRSS|Elapsed|ElapsedRaw|TotalCPU|MaxDiskRead|MaxDiskWrite|ConsumedEnergy|ConsumedEnergyRaw|State|ExitCode
+16068859|clover-bm16|batch|aion-0193|1|128|billing=197,cpu=128,mem=224000M,node=1|224000M|||00:04:18|258|08:51:08|||||COMPLETED|0:0
+16068859.batch|batch||aion-0193|1|128|cpu=128,mem=224000M,node=1||22.55M|22.55M|00:04:18|258|00:04.070|14.31M|0.97M|||COMPLETED|0:0
+16068859.extern|extern||aion-0193|1|128|billing=197,cpu=128,mem=224000M,node=1||||00:04:18|258|00:00:00|||||COMPLETED|0:0
+16068859.0|clover_leaf||aion-0193|1|128|cpu=128,mem=224000M,node=1||85.73M|83.95M|00:04:15|255|08:51:04|9.11M|5.64M|||COMPLETED|0:0

@@ -1,0 +1,12 @@
+Job ID: 16068857
+Cluster: aion
+User/Group: jegao/clusterusers
+State: COMPLETED (exit code 0)
+Nodes: 1
+Cores per node: 128
+CPU Utilized: 08:50:35
+CPU Efficiency: 96.40% of 09:10:24 core-walltime
+Job Wall-clock time: 00:04:18
+Memory Utilized: 10.52 GB
+Memory Efficiency: 4.81% of 218.75 GB (1.71 GB/core)
+The task which had the largest memory consumption differs by 101.87% from the average task max memory consumption
